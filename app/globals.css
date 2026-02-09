@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-primary antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background: linear-gradient(165deg, var(--background-deep) 0%, #e2e8f0 30%, var(--background) 65%, #f1f5f9 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+:root {
+  --background: #f8fafc;
+  --background-deep: #e2e8f0;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --accent: #ea580c;
+  --accent-light: #fb923c;
+  --accent-soft: rgba(234, 88, 12, 0.12);
+  --accent-muted: rgba(234, 88, 12, 0.08);
+  --border: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.12);
+  --success: #059669;
+  --danger: #dc2626;
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-accent/40 ring-offset-2;
+  --tw-ring-offset-color: #e2e8f0;
+}
+
+.dashboard-canvas {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-color: transparent;
+}
+
+.bento-grid {
+  --bento-gap: 1rem;
+}
+@media (min-width: 768px) {
+  .bento-grid {
+    --bento-gap: 1.25rem;
+  }
+}
